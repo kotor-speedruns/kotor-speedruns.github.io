@@ -1,6 +1,6 @@
 # Star Wars: Knights of the Old Republic II - The Sith Lords - All Planets Unrestricted Guide
 
-## v3.1: Female Jedi Route (Light Side)
+## v3.2: Female Jedi Route (Light Side)
 
 Written by [Redmage08](https://www.speedrun.com/users/Redmage08), [R4NG3](https://www.speedrun.com/users/R4NG3), and [indykenobi](https://www.speedrun.com/users/indykenobi).
 
