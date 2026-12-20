@@ -83,7 +83,7 @@ The brief overview of the route for the run, including planet order and major sk
 * Load the Academy and make a save
 * [Coordinate Warp](<../Major Glitches/Coordinate Warps#czerka-offices-to-polar-academy>) Kreia and 3C-FD to the Polar Academy
 * Use [3C-FD](<../Dev Tools/3C-FD>) to start the endgame
-* Kill Atris and make a save on citadel station
+* Kill Atris and make a save on wartime citadel station
 * Reload the academy
 * [AMG](<../Major Glitches/Anywhere Menu Glitch>) then talk to Handmaiden
 * Grab party members from the jail
@@ -92,21 +92,18 @@ The brief overview of the route for the run, including planet order and major sk
 *4. Korriban*
 
 * [Forward Hotshot](<../Major Glitches/Hotshot#forward-hotshots>) using a save in the cave into sith academy
-* Watch Master Vash's cutscene and loot her corpse
-
+* Watch Master Vash's cutscene
 
 *5. Nar Shaddaa*
 
 * Use [AMG](<../Major Glitches/Anywhere Menu Glitch>) to skip CS on Ebon Hawk
 * Use [AMG](<../Major Glitches/Anywhere Menu Glitch>) to skip Quello
-* Hard save at docks
 * [Coordinate Warp](<../Major Glitches/Coordinate Warps>) to end of warehouse
 * Use [3C-FD](<../Dev Tools/3C-FD>) to skip side quests
 * Use tutorial -> Peragus load to remove 3C
 * Return to Nar Shaddaa and take Atton to the bar
-* Hard Save on Goto’s Ship
-* Load original docks save to Goto’s ship
-* Use tutorial -> Peragus load to remove 3C
+* Hard Save on Goto’s Yacht
+* Load Ebon Hawk save to hotshot to Telos surface
 * Return to 3C on Telos surface, add Mira to party
 * [Forward Hotshot](<../Major Glitches/Hotshot#forward-hotshots>) to Goto's Yacht
 * [DLZ](../Major%20Glitches/Displaced%20Load%20Zone) to end the yacht
@@ -119,7 +116,7 @@ The brief overview of the route for the run, including planet order and major sk
 * Run to Mando camp
 * Fix wires as T3-M4
 * Fix Computer as T3-M4
-* Kill & loot Cannocks for parts as Kreia and MC
+* Kill & loot Cannoks for parts as Kreia and MC
 * Activate Detonator as Kreia
 * Kill Zakkeg & Loot him proof and loot skeleton for credits as MC
 * Tell the commander and Zuka what you’ve done
@@ -279,13 +276,12 @@ Notation:
 - Kreia accosts you telepathically again
 - Swap to 3C-FD and move towards Atton's cell
 - Activate [AMG](<../Major Glitches/Anywhere Menu Glitch>) via QS and open door
-- Mash convo until Atton's cell deactivates, then cancel the popup and QS/QL
+- Atton: 6,1,1,1,1 then cancel the popup and QS/QL
 - QS 4-5 times to cancel the fadeout
 - As [3C-FD](<../Dev Tools/3C-FD>), talk to MC: 9
 - As MC, activate [AMG](<../Major Glitches/Anywhere Menu Glitch>) via QS and run back towards hall to Kolto Tanks
 - Mash Atton/Kreia CS until HK-50 appears, then cancel popup and QS/QL
-- QS 4-5 times to cancel fadeout
-- Talk to Kreia to recruit her
+- Cycle Target Left then hit default action to talk to Kreia to recruit her
 - Talk to [3C-FD](<../Dev Tools/3C-FD>): 7
 - Immediately **Make a Hardsave** during the fadeout
 
@@ -357,7 +353,7 @@ Notation:
 - Talk to the Ithorian Droid: 2,2
 - Activate [AMG](<../Major Glitches/Anywhere Menu Glitch>) on the load
 - Once the cutscene starts, cancel the pop-up and QS/QL to skip it
-- Talk to Jana Lorso twice: 2 ... 1,1,1
+- Talk to Jana Lorso twice: 2 `|` 1,1,1
 - **Make a Hardsave**, then load the previous save (third from top)
 - Talk to the Ithorian Droid: 1
 - *Force: Cast Master Speed* before Chodo Habat accosts you
@@ -417,9 +413,9 @@ Notation:
 - [Load Menu Hotshot](<../Major Glitches/Hotshot#load-menu-hotshots>) to Prologue Hawk
   * **Make a Hardsave**, then load the Ebon Hawk cockpit save (last in list)
   * Activate [AMG](<../Major Glitches/Anywhere Menu Glitch>) via QS to perform the Load Menu Hotshot using the Military Base save
-- *Unequip MC: Remove KillBlaster and Lightsaber*
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to [Coordinate Warp to Military Base](<../Major Glitches/Coordinate Warps#prologue-hawk-to-underground-base>) (Down 1, Down 2)
 - **Make a Hardsave**
+- *Unequip MC: Remove KillBlaster and Lightsaber*
 - *Equip Kreia: Lightsaber in Primary Mainhand, KillBlaster Secondary Mainhand*
 - Use [Save Teleports](<../Techniques/Save Teleporting>) for all movement
 - Use KillBlaster to shoot the droids
@@ -429,7 +425,7 @@ Notation:
 - Use the terminal to destroy the droids
 - *Party: Add Bao-Dur*
 - Leave Kreia at the terminal
-- Use Bao-Dur (and [Save Teleport](<../Techniques/Save Teleporting>)) to reach the reactor room
+- Use Bao-Dur and [Save Teleport](<../Techniques/Save Teleporting>) to reach the reactor room
 - Tank Droid fight skip:
   * Activate [AMG](<../Major Glitches/Anywhere Menu Glitch>) via QS, then activate terminal
   * Cancel popup once CS starts
@@ -439,6 +435,7 @@ Notation:
 - Loot footlocker in left corner for hangar codes and metal box in the right corner for parts
 - [Save Teleport](<../Techniques/Save Teleporting>) with Kreia to hangar controls
 - Activate hangar controls
+- Swap weapons to KillBlaster
 - [Save Teleport](<../Techniques/Save Teleporting>) to shuttle and board it
 
 ## Polar Academy
@@ -450,24 +447,25 @@ Notation:
 - [Hard Buffer](<../Techniques/Save Buffering#hard-buffers>) into save menu
 - **Make a Hardsave**
 - Load save
-- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to Czerka Offices (Down 3, Down 5)
+- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to Czerka Offices ()
 - *Party: Add 3C-FD and Kreia*
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to [Coordinate Warp party to Polar Academy](<../Major Glitches/Coordinate Warps#czerka-offices-to-polar-academy>) (Down 1, Down 2)
 - Swap to Kreia, pause the game, and talk to [3C-FD](<../Dev Tools/3C-FD>)
 - Swap to MC and unpause to start the convo with [3C-FD](<../Dev Tools/3C-FD>): 2
   * Talking to 3C-FD like this keeps Kreia closer to Atris
   * This starts the endgame to make a save for later
-- Swap to Kreia and swap weapons to KillBlaster
+- Swap to Kreia (make sure you have the KillBlaster equipped)
 - As Kreia, [Save Teleport](<../Techniques/Save Teleporting>) to open the Meditation Room door
+- **Make a Hardsave** with Kreia in the short rectangular floor tile between the Meditation Room door and the circular area Atris is in
 - Atris fight:
   * First convo: 5
   * Shoot her with the KillBlaster
-  * Mash the second convo
+  * Second convo: 2,3,2,2
 - On load to the Wartime Citadel, [Hard Buffer](<../Techniques/Save Buffering#hard-buffers>) into save menu and **Make a Hardsave**
   
 ### Leaving Polar Academy
   
-- Load Polar Academy save
+- Load initial Polar Academy save
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>)
 - Talk to Handmaiden: 2
 - Cancel the pop-up and QS/QL when Atton/Kreia start talking in the prison cells
@@ -482,7 +480,8 @@ Notation:
 - Enter Ebon Hawk
 - Crew conversation
 - Watch exile cutscene and keep mashing
-- Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) after the cutscene then QS/QL Bao-Dur
+- After the cutscene with the council is over and Atton starts talking, the conversation is 1,1,3,3
+- Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) on load after the cutscene then QS/QL Bao-Dur
 - **Make a Hardsave**
 - Fly to Korriban
 
@@ -495,7 +494,7 @@ Notation:
 - Kreia accosts you
 - Enter Shyrack Caves
 - Activate Solo Mode
-- Swap to HK-47 and follow this map to this spot:
+- Swap to HK-47 and follow this map to this spot(NOTE THE TOP PATH MAY BE FASTER, NEED TO RETIME):
 
 ![hk47cavemap](/assets/images/kotor2/hk47cavemap.png)
 
@@ -509,9 +508,8 @@ Notation:
 - Forward [Hotshot](../Major%20Glitches/Hotshot)
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during the load, cancel the pop-up and QS/QL to skip CS again
 - Go towards the door as HK to trigger the conversation about Master Vash
-- Loot Master Vash
 - `}` Unequip MC
-- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Ebon Hawk()
+- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Ebon Hawk(Down 2, Down 3)
 - You'll be leaving the Ebon Hawk, just accept current party
 - Reenter the Ebon Hawk
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) on the load then cancel the pop-up and QS/QL cutscene
@@ -534,11 +532,12 @@ cancel the pop-up and QS/QL to skip Quello
 - Enter docks
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during load
 - Cancel the pop-up and QS/QL to skip Hanharr/Mira CS
-- Run to warehouse and open doors
-- **Make Hard Save**
-- `}` Unequip MC
+- `}` Unequip MC's KillBlaster
 - *Party: Add T3-M4*
-- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to Polar Academy Ramp Save()
+- Activate Solo Mode
+- Run MC to warehouse door
+- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to INITIAl Polar Academy Ramp Save()
+  * Be sure *not* to overwrite the save of Kreia in front of Atris!
 - Put T3-M4 in position for a [Coordinate Warp](<../Major Glitches/Coordinate Warps>)
 
 ![t3polarramp](/assets/images/kotor2/t3polarramp.png)
@@ -546,23 +545,22 @@ cancel the pop-up and QS/QL to skip Quello
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Warehouse
 - Talk to B4-R5
 - Switch to MC and hit trigger to get kicked out
-- Wait to become Atton and journal to update
+- Wait to become Atton
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>)to Telos Military Base
 - *Party: Add [3C-FD](<../Dev Tools/3C-FD>)*
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Docks
-- Use 3C-FD to enter Refugee Landing Pad
+- Use [3C-FD](<../Dev Tools/3C-FD>) to enter Refugee Landing Pad
 - Re-enter docks
 - Talk to Atton as [3C-FD](<../Dev Tools/3C-FD>): 1
 - Talk to [3C-FD](<../Dev Tools/3C-FD>) as Atton: 2
 - [Load Menu Hotshot](<../Major Glitches/Hotshot#load-menu-hotshots>) to first Prologue save
-- Swap to 3C-FD
+- Swap to [3C-FD](<../Dev Tools/3C-FD>)
 - Skip tutorial: 2
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Docks
 - Exit to Refugee Landing Pad
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during load
 - Enter Entertainment Promenade
 - `}` Equip KillBlaster to Atton
-- `>` Auto-Level Atton
 - Go to the right door into the Cantina
 - Be sure to QS before the next trigger, if you roll a 1 Atton dies
 - Walk to the bar to trigger Twin suns
@@ -573,21 +571,19 @@ cancel the pop-up and QS/QL to skip Quello
 - [Save Teleport](<../Techniques/Save Teleporting>) Exchange Thugs again
 - Enter Tienn Tubb's shop
 - Droid accosts you: 2
-- Tien Tubb
+- Talk to Tien Tubb
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during load then cancel popup and QS/QL to skip Goto cutscene
 
 ### Goto’s Yacht
 - **Make a Hardsave**
-- Load first Docks save near warehouse
-- [Load Menu Hotshot](<../Major Glitches/Hotshot#load-menu-hotshots>) to first Prologue save
-- Skip tutorial: 2
+- Load Ebon Hawk save near from before Nar Shaddaa
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to Restoration Zone
 - Once loaded into Czerka Site, go back into Restoration Zone
 - Talk to [3C-FD](<../Dev Tools/3C-FD>): 1
 - **Make a Hardsave**
 - Load Goto's Yacht save
 - [Forward Hotshot](<../Major Glitches/Hotshot#main-menu-hotshots>)
-- [DLZ](../Major%20Glitches/Displaced%20Load%20Zone) to end goto's yacht([link](https://www.youtube.com/watch?v=Nuttei46XZY))
+- [DLZ](../Major%20Glitches/Displaced%20Load%20Zone) to end Goto's Yacht([link](https://www.youtube.com/watch?v=Nuttei46XZY))
 - Zez: 1,1,1,1,3,1,1,1
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Ebon Hawk
 - Cancel party screen
@@ -607,6 +603,7 @@ cancel the pop-up and QS/QL to skip Quello
 - T3-M4: 3,2x-
 - Activate Solo Mode
 - [Save Teleport](<../Techniques/Save Teleporting>) through the jungle
+  * Try to hold cutscenes in save buffers as long as possible, if you can hit multiple you skip all of the ones after the first one
 - [Save Teleport](<../Techniques/Save Teleporting>) past the Duros trigger
     * If failed: 5
 - Load the next area
@@ -615,7 +612,6 @@ cancel the pop-up and QS/QL to skip Quello
 - Activate Solo Mode
 - **Make a Hardsave**
 - Swap to T3-M4
-- `>` Auto Level T3-M4
 - Talk to Zuka
 - Repair wire
 - Use T3-M4 to run to Telemetry Computer
@@ -629,14 +625,13 @@ cancel the pop-up and QS/QL to skip Quello
 ![APdxnmap](/assets/images/kotor2/APdxnmap.png)
 
 - Activate Solo Mode
-- `}` Equip KillBlaster to Kreia
-- Use Kreia to go along the right path to kill Cannock #1
+- Use Kreia to go along the right path to kill Cannok #1
 - Swap to MC while Kreia attacks
-- Kill Cannock #2 
-- While MC is killing, use Kreia to Loot Cannock she killed
+- Kill Cannok #2 
+- While MC is killing, use Kreia to Loot Cannok she killed
 - Trigger the detonator further up the hill
 - Swap back to MC
-- Kill Cannock #3 and loot it
+- Kill Cannok #3 and loot it
 - Kill Zakkeg and loot the Zakkeg Ear
 - Loot Skeleton in back of area for credits
 - Use T3-M4 to enter the Mandalorian 
@@ -652,30 +647,24 @@ cancel the pop-up and QS/QL to skip Quello
 - Use Kreia with KillBlaster on the pack nearest the shuttle
 - Activate Solo Mode
 - Use MC to run towards Mandalore's building
-- [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>), cancel the popup, and QS/QL the "FOR MANDALORE" CS
-    * Sometimes you will [Save Teleport](../Techniques/Save%20Teleport) past this trigger in which case simply cancel the popup
+- [Save Teleport](../Techniques/Save%20Teleport) past the FOR MANDALORE trigger to skip spawns
 - Trigger the Assassin pack outside Mandalore's building and kill them
-- Kill the rest of the Sith in the main courtyard
 - Game will start the next section and take you to Onderon (eventually)
 - Confirm party popup
 
 ## Onderon 1
 
-- Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) on load
-- Cancel the popup and QS/QL to skip Talia conversation
-- Mash Port Master
+- [Save Teleport](../Techniques/Save%20Teleport) forward in the fade in to Onderon then mash the cutscene that starts
 - Mash Checkpoint guard and enter Merchant Quarter
-- [Save Teleport](../Techniques/Save%20Teleport) to Western Square to skip the debaters
-    * If fail: Politics Debaters: 4
+- [Save Teleport](../Techniques/Save%20Teleport) to Western Square 
+- Politics Debaters: 4
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during the load then cancel popup and QS/QL
-- Activate Solo Mode
 - Talk to Thug to the right of the Rodian
 - Swap to Mandalore
 - Re-enter Merchant Quarter
 - Activate Solo Mode
     * ***IMPORTANT NOTE**: When activating Solo Mode on this planet, double-tap your "Swap Party Members" hotkey to cycle through the party and keep them in place*
-- [Save Teleport](../Techniques/Save%20Teleport) to Riikan to skip debaters again
-    * If fail: Politics Debaters: 4
+- [Save Teleport](../Techniques/Save%20Teleport) to Riikan
 - Talk to Riikan: 1x5,3
 - Swap back to MC and enter Western Square
 - [Save Teleport](../Techniques/Save%20Teleport) to Cantina
@@ -685,27 +674,32 @@ cancel the pop-up and QS/QL to skip Quello
 - Swap to Mandalore
 - Exit cantina
 - Activate Solo Mode
-- Loot Broken droid
 - Swap to MC
+- Loot Broken droid
+- Swap to Mandalore
 - Re-enter cantina
 - Activate Solo Mode
 - Talk to Panar
-- Swap to Mandalore
+- Swap to MC
 - Exit Cantina
 - Activate Solo Mode
 - Talk to 1B-8D to buy the recording of the captain's 
-- Swap to MC
+- Swap to Mandalore
 - Enter cantina
+- Swap to MC
+  * You need to be MC when trigger the following conversations in order for the NPCs to spawn as fast as possible
 - Talk to Kiph
 - Talk to Nikko then -> Riikan then -> Dhagon Ghent
 - Mash through thug conversation just outside Dhagon Ghent's place
 - Re-enter cantina
 - Activate Solo Mode
 - Kill Bakkel and loot body
+- Swap to Mandalore
 - Exit Cantina
+- Swap to MaC
 - Talk to Dhagon
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during the load, then cancel popup and QS/QL
-- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to Ebon Hawk save
+- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) to Ebon Hawk save(Down 2, Down 3)
 
 
 ## Dxun 2
@@ -719,15 +713,15 @@ cancel the pop-up and QS/QL to skip Quello
 - Talk with the Mandalorians
 - Talk to Xarga with Handmaiden after load in
 - [Load Menu Hotshot](<../Major Glitches/Hotshot#load-menu-hotshots>) to Mando camp
-- Use party members to position for a [Coordinate Warp](<../Major Glitches/Coordinate Warps>) roughly in the middle of the battle circle
+- Use Bao-Dur to position for a [Coordinate Warp](<../Major Glitches/Coordinate Warps>) roughly in the middle of the battle circle
 
 
 ![apjungletombhotshot](/assets/images/kotor2/apjungletombhotshot.png)
 
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Dxun
-- [Save Teleport](../Techniques/Save%20Teleport) to enter Sith Tomb
-- Pause on Load in, swap to handmaiden
-- Quicksave
+- Enter Sith Tomb
+- Pause on Load in, swap to Handmaiden
+- Quicksave for safety
 - Unpause and Talk to Xarga the first time, keeping mouse hovering over him
 - RIGHT AFTER first conversation, Dialogue Glitch to complete the Sith Tomb
     * This glitch involves spamming default action while you mash click on Xarga
@@ -736,6 +730,7 @@ cancel the pop-up and QS/QL to skip Quello
 
 ## Onderon 2
 
+- Confirm party popup with just Kreia
 - [Save Teleport](../Techniques/Save%20Teleport) to Skyramp
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Mandalorian Camp
 - Place Kreia in position for a [Coordinate Warp](<../Major Glitches/Coordinate Warps>)
@@ -749,50 +744,50 @@ cancel the pop-up and QS/QL to skip Quello
     * You can always delete this save afterwards to keep your saves in line with the route.
 - [Save Teleport](../Techniques/Save%20Teleport) straight through the far door
 - Watch cutscene
+- Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) 
 - Talk to Tobin
-- Watch 2nd cutscene
+- Watch 2nd cutscene by canceling the popup and hitting Quicksave every time a dialogue starts. The line of dialouge the MC says must be clicked on then press quicksave and the conversation will continue
 - Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) then kill Beast with popup active
 - As next cutscene starts, cancel the popup and QS/QL to skip it
-- Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) again
 - Run into palace room and trigger Kavar 
     * DO NOT [Save Teleport](../Techniques/Save%20Teleport) too far! TRIGGER IS EASY TO MISS and hitting Talia before Kavar breaks the game!
-- Cancel popup and QS/QL to skip Kavar fighting once he spawns
-- Trigger Talia next
+- Watch Kavar fight
+- [Save Teleport](../Techniques/Save%20Teleport) to trigger Talia next
 - Shoot Vaklu with KillBlaster
 - Post fight dialogue: 1,2,1
 - Kavar: 2,1,1,1,1,3
 - Talk to Talia to be automatically returned to the Ebon Hawk
 - Enter Ebon Hawk
-- Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during load to skip any party member cutscenes on the ship(There shouldn't be one this time but if you ever re-entered the Hawk then there will be)
+  * Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during load to skip any party member cutscenes on the ship(There shouldn't be one this time but if you ever re-entered the Hawk then there will be)
 - Fly to Dantooine
 
 ## Dantooine
 
 ### Meeting Disciple
 
-- *Party: Add T3-M4*
+- *Party: Add Atton*
 - Dillan: 5
     * If lightsaber is out: 3
 - **Make a Hardsave** outside Khoonda
 - Activate Solo Mode
-- Swap to T3-M4
+- Swap to Atton
 - [Save Teleport](../Techniques/Save%20Teleport) to Enclave Courtyard
+- Swap to MC
 - [DLZ](../Major%20Glitches/Displaced%20Load%20Zone) into Enclave sub-level
 
 ![subleveldlz](/assets/images/kotor2/subleveldlz.png)
 
-- Activate Solo Mode
 - Go right then through the sublevel towards back of building
-- Disciple: 1,5,5
+- Disciple: 1,5,5,1
 - Loot mercs in the room with Disciple
+- Activate Solo Mode
 - [Load Menu Hotshot](<../Major Glitches/Hotshot#load-menu-hotshots>) to Khoonda Plains
 
 ### "Saving" Khoonda
 
-- Go to the Crystal Caves as T3-M4
-- Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during the load then QS/QL
-- Activate Solo Mode
-- Save Vrook
+- Go to the Crystal Caves as Disciple
+- Activate [AMG](<../Major%20Glitches/Anywhere%20Menu%20Glitch>) during the load then once the cutscene starts, cancel the popup and QS/QL
+- Save Vrook by killing all the mercs
 - [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Khoonda Plains
 - Enter Khoonda
 - Admin: 5
@@ -871,24 +866,15 @@ cancel the pop-up and QS/QL to skip Quello
 
 ### Malachor Depths
 
-- Cutscene with Sion and Traya forever
-- **Make a Hardsave once on Malachor**
-- Load Czerka Offices
-- [Forward Hotshot](<../Major Glitches/Hotshot#main-menu-hotshots>)
-- Add G0-T0 and Mira
-- Position G0-T0 on rectangular spot on ground in front of the right window
-
-![gotowindow](/assets/images/kotor2/gotowindow.png)
-
-- [Neo Hotshot](<../Major Glitches/Hotshot#neo-hotshots>) back to Malachor Surface
-- [Save Teleport](<../Techniques/Save Teleporting>) as G0-T0 to Malachor Depths
+- Long cutscene with Sion and Traya(Mash the conversation during it)
+- [Forward Hotshot](<../Major Glitches/Hotshot#main-menu-hotshots>) to [Coordinate Warp Kreia to Malachor Surface](<../Major Glitches/Coordinate Warps#polar-academy-to-malachor-surface>) (Up 9?) 
+- [Save Teleport](<../Techniques/Save Teleporting>) as Kreia to Malachor Depths
   * Activate [AMG](<../Major Glitches/Anywhere Menu Glitch>) on the load
-- Double [QS Hotshot](<../Major Glitches/Hotshot#quick-save-hotshots>) to [Coordinate Warp G0-T0 or Mira to the origin](<../Major Glitches/Coordinate Warps#origin-warp-to-malachor-depths>):
+- Double [QS Hotshot](<../Major Glitches/Hotshot#quick-save-hotshots>) to [Coordinate Warp Kreia or 3C-FD to the origin](<../Major Glitches/Coordinate Warps#origin-warp-to-malachor-depths>):
   * Open Options, highlight "Load Game" and "Cancel", and press Enter
   * QS, then press Enter and OK to load the Quick Save
   * After the load, QS again, then use the mouse to load the Quick Save
     * As before, you can instead open Options and press Enter and OK, then clear menus afterwards
-  * This example shows Kreia and 3C-FD, but the trick is exactly the same to execute
 - Swap to the party member near the academy and [Save Teleport](<../Techniques/Save Teleporting>) inside
 - [Forward Hotshot](<../Major Glitches/Hotshot#main-menu-hotshots>) to [Coordinate Warp HK-47 to Trayus Academy](<../Major Glitches/Coordinate Warps#command-deck-to-trayus-academy>)
 - Run backwards as HK-47 to enter the Trayus Core
@@ -896,21 +882,28 @@ cancel the pop-up and QS/QL to skip Quello
 ### Darth Traya
 
 - Swap to MC and swap weapons to KillBlaster
-- [Hard Buffer](<../Techniques/Save Buffering#hard-buffers>) the initial 
- - This can also be skipped via [Save Teleport](<../Techniques/Save Teleporting>) if you go far enough
+- Activate [AMG](<../Major Glitches/Anywhere Menu Glitch>) on
+- [Save Teleport](<../Techniques/Save Teleporting>) to Traya
+- Cancel popup and QS/QL once conversation starts
+- This can also be skipped via [Save Teleport](<../Techniques/Save Teleporting>) if you go far enough, but keep the popup until you talk to Traya then cancel the popup and QS/QL to skip phase 1
 - Stand next to Traya
-- First Phase skip:
+- Phase skip:
   * Talk to Traya: 4,4
   * Mash default action as the conversation ends to start the next one
   * If you miss this, just shoot her
-- Second conversation: 4
-  * You can also skip the second phase by mashing default action but it's very difficult
-- Shoot her again to win!
+  
 *~!Time ends at the start of Traya's last dialogue!~*
 - Traya: 4
 
 
 ## Version History  
+
+**v3.2(December 2026)**
+- Changed Malachor hotshot to a forward hotshot with Kreia
+- Added AMG QS dialouge skip for cutscene with Tobin
+- Added how to skip spawns in Sith ambush on Dxun
+- Changed/shortened Atris and Atton conversations
+- Miscellaneous fixes
 
 **v3.1(November 2026)**
 - Added Goto's Yacht DLZ
